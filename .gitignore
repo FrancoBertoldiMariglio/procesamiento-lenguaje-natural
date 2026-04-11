@@ -32,7 +32,21 @@ env/
 .env
 .env.local
 
-# Datasets pesados (>50MB) - no versionar en git
-# Guardar en almacenamiento externo (Google Drive, etc.) y referenciar en el documento
-Actividad 1/02Dataset_sin_procesar.csv
-*.parquet
+# Grabaciones de clase (pesadas, van a Notion/Drive)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.m4v
+
+# Datasets en formatos tipicamente pesados
+actividades/*/datos/*.parquet
+actividades/*/datos/*.h5
+actividades/*/datos/*.hdf5
+actividades/*/datos/*.feather
+actividades/*/datos/*.pkl
+actividades/*/datos/*.npy
+actividades/*/datos/*.npz
+
+# Datasets CSV grandes especificos (agregar a mano cuando aparezcan archivos >50MB)
+**/02Dataset_sin_procesar.csv
