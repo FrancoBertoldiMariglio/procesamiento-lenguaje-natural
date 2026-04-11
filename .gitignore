@@ -31,3 +31,8 @@ env/
 # Env / secretos
 .env
 .env.local
+
+# Datasets pesados (>50MB) - no versionar en git
+# Guardar en almacenamiento externo (Google Drive, etc.) y referenciar en el documento
+Actividad 1/02Dataset_sin_procesar.csv
+*.parquet
